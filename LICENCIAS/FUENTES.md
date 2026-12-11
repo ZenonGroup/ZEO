@@ -1,0 +1,57 @@
+# Skills de terceros incluidas en ZEO
+
+Todas con licencia MIT. El texto de cada licencia está en esta carpeta.
+
+| Skill | Repositorio | Commit |
+|---|---|---|
+| `analytics-and-reporting` | https://github.com/social-media-skills/skills | f28cef2 |
+| `audience-research` | https://github.com/social-media-skills/skills | f28cef2 |
+| `blue-ocean-strategy` | https://github.com/wondelai/skills | c376781 |
+| `brand-positioning` | https://github.com/arnabbagxd/Brand-building-skills | 4a0a8b5 |
+| `brand-profile` | https://github.com/social-media-skills/skills | f28cef2 |
+| `brand-strategy` | https://github.com/arnabbagxd/Brand-building-skills | 4a0a8b5 |
+| `brand-voice` | https://github.com/arnabbagxd/Brand-building-skills | 4a0a8b5 |
+| `challenge` | https://github.com/alirezarezvani/claude-skills | ea7b5ab |
+| `competitor-analysis` | https://github.com/social-media-skills/skills | f28cef2 |
+| `contagious` | https://github.com/wondelai/skills | c376781 |
+| `content-calendar` | https://github.com/social-media-skills/skills | f28cef2 |
+| `content-pillars` | https://github.com/social-media-skills/skills | f28cef2 |
+| `creator-monetization` | https://github.com/social-media-skills/skills | f28cef2 |
+| `executive-mentor` | https://github.com/alirezarezvani/claude-skills | ea7b5ab |
+| `experimentation-and-ab-testing` | https://github.com/social-media-skills/skills | f28cef2 |
+| `founder-board` | https://github.com/Jakeschincariol/founder-skill | fd9385b |
+| `founder-cfo` | https://github.com/Jakeschincariol/founder-skill | fd9385b |
+| `founder-offer` | https://github.com/Jakeschincariol/founder-skill | fd9385b |
+| `founder-pricing` | https://github.com/Jakeschincariol/founder-skill | fd9385b |
+| `goals-and-kpis` | https://github.com/social-media-skills/skills | f28cef2 |
+| `good-strategy-bad-strategy` | https://github.com/wondelai/skills | c376781 |
+| `hard-call` | https://github.com/alirezarezvani/claude-skills | ea7b5ab |
+| `hook-writer` | https://github.com/social-media-skills/skills | f28cef2 |
+| `humanizer` | https://github.com/blader/humanizer | a32f244 |
+| `hundred-million-offers` | https://github.com/wondelai/skills | c376781 |
+| `idea-generation-and-ideation` | https://github.com/social-media-skills/skills | f28cef2 |
+| `influence-psychology` | https://github.com/wondelai/skills | c376781 |
+| `lead-magnets-and-funnels` | https://github.com/social-media-skills/skills | f28cef2 |
+| `lean-startup` | https://github.com/wondelai/skills | c376781 |
+| `made-to-stick` | https://github.com/wondelai/skills | c376781 |
+| `marketing-council` | https://github.com/coreyhaines31/marketingskills | 8fd2fca |
+| `outlier-finder` | https://github.com/ArjunMal1311/socials-skills | 1f79289 |
+| `personal-brand` | https://github.com/arnabbagxd/Brand-building-skills | 4a0a8b5 |
+| `personal-brand-ops` | https://github.com/YonasValentin/personal-brand-ops | ad6a5cd |
+| `public-speaking` | https://github.com/guycoful/public-speaking-skill | 2d78ec2 |
+| `reel-analyzer` | https://github.com/ArjunMal1311/socials-skills | 1f79289 |
+| `reels-script` | https://github.com/social-media-skills/skills | f28cef2 |
+| `share-check` | https://github.com/ArjunMal1311/socials-skills | 1f79289 |
+| `short-form-video-script` | https://github.com/social-media-skills/skills | f28cef2 |
+| `social-strategy` | https://github.com/social-media-skills/skills | f28cef2 |
+| `storytelling-and-narrative` | https://github.com/social-media-skills/skills | f28cef2 |
+| `stress-test` | https://github.com/alirezarezvani/claude-skills | ea7b5ab |
+| `tiktok-script` | https://github.com/social-media-skills/skills | f28cef2 |
+| `viral-hooks` | https://github.com/rediumvex/viral-hooks-skill | e26b339 |
+| `viral-reverse-engineering` | https://github.com/social-media-skills/skills | f28cef2 |
+| `voice-builder` | https://github.com/social-media-skills/skills | f28cef2 |
+| `weekly-review` | https://github.com/alirezarezvani/claude-skills | ea7b5ab |
+| `youtube-shorts` | https://github.com/social-media-skills/skills | f28cef2 |
+| `yt-retention` | https://github.com/Jakeschincariol/youtube-agent-skill | a2feb21 |
+| `reflect` | https://github.com/alirezarezvani/claude-skills | ea7b5ab |
+| `founder-coach` | https://github.com/alirezarezvani/claude-skills | ea7b5ab |

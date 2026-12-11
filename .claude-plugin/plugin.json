@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "zeo",
+  "version": "0.1.0",
+  "description": "ZEO: socio de marketing con IA para creadores de contenido. Estrategia, investigación de nichos con Apify, guiones para videos cortos, marca personal, métricas y un equipo de seis agentes.",
+  "author": {
+    "name": "ZenonGroup"
+  },
+  "keywords": ["marketing", "creadores", "videos cortos", "tiktok", "reels", "shorts", "marca personal", "apify", "español"]
+}

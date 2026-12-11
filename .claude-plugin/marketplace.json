@@ -1,0 +1,16 @@
+{
+  "name": "zeo",
+  "owner": {
+    "name": "ZenonGroup"
+  },
+  "metadata": {
+    "description": "Marketplace de ZEO, socio de marketing con IA para creadores en español."
+  },
+  "plugins": [
+    {
+      "name": "zeo",
+      "source": "./",
+      "description": "ZEO: socio de marketing con IA para creadores de contenido en español."
+    }
+  ]
+}
